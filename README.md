@@ -4,7 +4,7 @@
 
 Nettoyage, réparation et entretien d'un PC Windows. Gratuit, en français, sans publicité.
 
-**[Télécharger Scrub pour Windows](https://github.com/mario07teck-sys/scrub/releases/latest)** (Windows 10 et 11)
+**[Télécharger Scrub pour Windows](https://github.com/mario07teck-sys/scrub/releases/download/v1.0.1/Scrub-Setup-1.0.1-avec-pilotes.exe)** (Windows 10 et 11, 344 Mo, pilotes de cartes réseau compris)
 
 ![Scrub](accueil.png)
 
@@ -13,7 +13,8 @@ Nettoyage, réparation et entretien d'un PC Windows. Gratuit, en français, sans
 - **Nettoyage** : fichiers temporaires, Corbeille, cache des navigateurs, restes de logiciels désinstallés.
 - **Windows** : contrôle des fichiers du système, déblocage des mises à jour.
 - **Menaces** : retrouve ce que l'antivirus de Windows bloque encore et encore, et retire ce qui le relance.
-- **Pilotes** et **Logiciels** : ce qui manque ou n'est plus à jour.
+- **Pilotes** : cherchés sur Windows Update et chez Microsoft, composant par composant ; 82 pilotes Wi-Fi et Ethernet emportés pour un PC sans internet.
+- **Logiciels** : ceux qui ne sont plus à jour.
 - **Démarrage** et **Optimisation** : ce qui se lance tout seul, réglages de Windows, tous réversibles.
 - **Outils** : désinstaller, voir ce qui prend de la place, fichiers en double, état du matériel, fiche de passage en PDF.
 
