@@ -4,7 +4,7 @@
 
 Nettoyage, réparation et entretien d'un PC Windows. Gratuit, en français, sans publicité.
 
-**[Télécharger Scrub pour Windows](https://github.com/mario07teck-sys/scrub/releases/download/v1.0.3/Scrub-Setup-1.0.3-avec-pilotes.exe)** (Windows 10 et 11, 345 Mo, pilotes de cartes réseau compris)
+**[Télécharger Scrub pour Windows](https://github.com/mario07teck-sys/scrub/releases/download/v1.0.4/Scrub-Setup-1.0.4-avec-pilotes.exe)** (Windows 10 et 11, 346 Mo, pilotes de cartes réseau compris)
 
 ![Scrub](accueil.png)
 
